@@ -1,0 +1,39 @@
+
+drive  的unique数量为  3
+transmission  的unique数量为  3
+size  的unique数量为  4
+fuel  的unique数量为  5
+condition  的unique数量为  6
+title_status  的unique数量为  6
+cylinders  的unique数量为  8
+paint_color  的unique数量为  12
+type  的unique数量为  13
+manufacturer  的unique数量为  41
+state  的unique数量为  51
+
+model  的unique数量为  21563
+
+
+最佳参数:
+  最佳CV RMSE: 1.5274
+  参数组合:
+    n_estimators: 225
+    max_depth: 8
+    learning_rate: 0.1971896176097348
+    subsample: 0.7934229507978476
+    colsample_bytree: 0.9786250518682498
+    reg_lambda: 0.11940630501186612
+    min_child_weight: 7
+
+
+
+最佳参数:
+  最佳CV RMSE: 1.4202
+  参数组合:
+    n_estimators: 862
+    max_depth: 9
+    learning_rate: 0.1525750330703524
+    subsample: 0.8773552137174813
+    colsample_bytree: 0.8390745465716013
+    reg_lambda: 0.7907555956119174
+    min_child_weight: 9
